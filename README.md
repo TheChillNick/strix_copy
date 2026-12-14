@@ -38,6 +38,14 @@
 > [!TIP]
 > **New!** Strix integrates seamlessly with GitHub Actions and CI/CD pipelines. Automatically scan for vulnerabilities on every pull request and block insecure code before it reaches production - [Get started with no setup required](https://app.strix.ai?utm_source=github&utm_medium=readme&utm_content=tip_ci).
 
+<!-- project-media:start -->
+<p align="center">
+  <a href="assets/media/poster.png"><img src="assets/media/preview.webp" width="640" alt="A teal and gold owl blinks and tilts its head under a crescent moon. Fireflies drift among the leaves."></a>
+  <br>
+  <a href="assets/media/loop.mp4">Watch the 6-second loop</a> &nbsp;·&nbsp; <a href="assets/media/fluid.svg">Animated background (SVG)</a> &nbsp;·&nbsp; <a href="assets/media">All media</a>
+</p>
+<!-- project-media:end -->
+
 ---
 
 

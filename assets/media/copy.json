@@ -1,0 +1,18 @@
+{
+  "id": 38,
+  "name": "strix_copy",
+  "visibility": "public",
+  "archived": false,
+  "title": "Strix",
+  "category": "Design",
+  "colors": [
+    "#070f25",
+    "#38beb0",
+    "#ffb632",
+    "#fff2b0"
+  ],
+  "en": "A geometric portrait of a golden-eyed owl beneath a crescent moon.",
+  "cs": "Geometrický portrét sovy se zlatýma očima pod srpkem měsíce.",
+  "alt_en": "A teal and gold owl blinks and tilts its head under a crescent moon. Fireflies drift among the leaves.",
+  "alt_cs": "Pod srpkem měsíce mrká tyrkysovo-zlatá sova a naklání hlavu. Mezi listy poletují světlušky."
+}
